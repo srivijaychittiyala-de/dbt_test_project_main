@@ -1,0 +1,14 @@
+dbt_test_project:
+  target: dev
+  outputs:
+    dev:
+      account: sg92523.central-india.azure
+      client_session_keep_alive: true
+      database: DBT_DEV_DB
+      password: D@rk#0rse@2327
+      role: DBT_DEV_ROLE
+      schema: DBT_DEV_SCHEMA
+      threads: 8
+      type: snowflake
+      user: VIJAYVKC113
+      warehouse: DBT_WH

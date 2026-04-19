@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: dbt_dev_schema
+    database: DBT_DEV_DB
+    schema: DBT_DEV_SCHEMA
+    tables:
+      - name: dim_customer
+      - name: dim_date
+      - name: dim_product
+      - name: dim_store
+      - name: fact_returns
+      - name: fact_sales
