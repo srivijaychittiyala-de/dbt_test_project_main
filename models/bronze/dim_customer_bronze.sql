@@ -4,6 +4,8 @@
     database = 'DBT_DEV_DB',
     schema = 'BRONZE'
     )
+
+    
 }}
 
 with source as (
